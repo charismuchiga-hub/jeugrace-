@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pour Grâce — Bonne Année 2027 &amp; Jeux de Vérités</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <!-- BANNIÈRE BONNE ANNÉE -->
+    <div class="ny-banner" aria-label="Bonne Année 2027">
+      <div class="ny-sparks">✦ 🎆 ✦</div>
+      <div class="ny-title">BONNE ANNÉE</div>
+      <div class="ny-year">2027</div>
+      <p class="ny-wish">Que cette nouvelle année t’apporte joie, lumière et réussite sans fin.</p>
+      <!-- Option : si tu ajoutes une image rognée dans le même dossier, décommente la ligne ci-dessous -->
+      <!-- <img class="ny-custom-img" src="bonne-annee.jpg" alt="Bonne Année pour Grâce" /> -->
+    </div>
+
+    <!-- ÉCRAN D'ACCUEIL -->
+    <div id="start-screen">
+      <div class="step-badge">Jeu Secret</div>
+      <h1>Grâce</h1>
+      <p class="subtitle">Choisis une couleur… chaque bouton cache une question. Pas de triche, réponds avec sincérité.</p>
+      <button class="btn-primary" id="start-btn">Commencer</button>
+    </div>
+
+    <!-- ÉCRAN DE JEU -->
+    <div id="game-screen" class="hidden">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="step-badge" id="step-badge">Manche 1 / 5</div>
+      <div class="prompt-text" id="prompt-text"></div>
+
+      <!-- Choix de couleur -->
+      <div id="color-choices" class="btn-grid"></div>
+
+      <!-- Choix de réponse -->
+      <div id="answer-choices" class="btn-stack hidden"></div>
+    </div>
+
+    <!-- ÉCRAN FINAL -->
+    <div id="end-screen" class="hidden">
+      <div class="step-badge">Terminé • Bonne Année 2027</div>
+      <h1>Bien joué Grâce !</h1>
+      <p class="subtitle">Voici le résumé de tes réponses. Clique ci-dessous pour me les envoyer.</p>
+
+      <div class="summary-list" id="summary-list"></div>
+
+      <button class="btn-primary" id="send-whatsapp-btn">Envoyer mes réponses sur WhatsApp</button>
+      <button class="btn-secondary" id="restart-btn">Rejouer</button>
+      <p class="note">Tes réponses sont enregistrées localement sur cet appareil jusqu'à l'envoi.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
